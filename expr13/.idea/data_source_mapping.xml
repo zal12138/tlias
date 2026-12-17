@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/Query.sql" value="09bbfca9-6d7c-4a44-9d74-a07e8bc12f77" />
+    <file url="file://$PROJECT_DIR$/src/main/java/cn/edu/sdju/soft/dao/FanDaoImpl.java" value="09bbfca9-6d7c-4a44-9d74-a07e8bc12f77" />
+  </component>
+</project>
